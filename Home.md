@@ -1,1 +1,1 @@
-Welcome to the MonoAudio wiki!
+Welcome to the Shamisen wiki!
