@@ -1,6 +1,6 @@
 # OffsetSByte struct
-Namespace: `MonoAudio`  
-Assemblies: `MonoAudio.dll`
+Namespace: `Shamisen`  
+Assemblies: `Shamisen.dll`
 
 Represents an 8-bit signed integer in [Offset Binary](https://en.m.wikipedia.org/wiki/Offset_binary) format.  
 
